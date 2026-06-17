@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cineflow Creator Registration</title>
+</head>
+<body>
+    <header>
+<h1>Join the Cineflow Creator Program</h1>
+    </header>
+    <main>
+<section id="promo">
+        <h2>Welcome video</h2>
+        <video width="600" controls poster="poster.jpg">
+            <source src="promo1.mp4" type="video/mp4">
+            <source src="promo2.mp4" type="video/mp4">
+        </video>
+    </section>
+    <section id="Registration">
+        <form action="/submit-registration" method="post" enctype="multipart/form-data">
+            
+            <fieldset>
+                <legend>Personal Information</legend>
+               
+                <label for="fullname">Full Name:</label>
+                <input type="text" id="fullname" name="fullname" required>
+                
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" required>
+                
+                <label for="password">password</label>
+                <input type="password" id="password" name="password" required>
+            </fieldset>
+            
+            <fieldset>
+                <legend>Channel Details</legend>
+
+                <label for="Channel">Channel Name</label>
+                <input type="text" id="channel" name="channel" required>
+
+                <label for="category">Content category</label>
+                <select id="category" name="category">
+                    <option>Gaming</option>
+                    <option>food</option>
+                </select>
+
+            </fieldset>
+
+            <div class="form-actions">
+                <button type="submit">Register account</button>
+                <button type="reset">Clear Form</button>
+
+            </div>
+        </form>
+
+    </section>
+    </main>
+    
+    
+    
+</body>
+</html>
